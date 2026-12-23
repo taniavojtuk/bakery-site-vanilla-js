@@ -27,7 +27,7 @@
                     </ul>
                 </nav>
 
-                <button class="button" type="submit">Замовити дзвінок</button>
+                <button class="button modal-btn-open" type="button">Замовити дзвінок</button>
             </div>
 
         </div>
@@ -119,7 +119,7 @@
             <h2 class="formats-title section-title centered"> Формати </h2>
                 <div class="formats-container">
                     <button class="carousel-button" type="button">
-                        <svg class="carousel-arrow" width="16px" height="16px">
+                        <svg width="16px" height="16px">
                             <use href="img/symbol-defs.svg#icon-arrow"></use>
                         </svg>
                     </button>
@@ -183,7 +183,7 @@
                             </article>
                         </li>
                     </ul>
-                    <button class="carousel-button" type="button">
+                    <button class="carousel-button next" type="button">
                         <svg class="carousel-arrow" width="16px" height="16px">
                             <use href="img/symbol-defs.svg#icon-arrow"></use>
                         </svg>
@@ -261,6 +261,25 @@
         </div>
     </footer>
 
+    <!-- is-hidden -->
+    <div class="backdrop ">
+        <div class="modal">
+            <button class="modal-btn-close" type="button">Close</button>
+            <h2>Замовити дзвінок</h2>
+            <p> Залишіть заявку та наш спеціаліст зв'яжеться з Вами! </p>
+            <form action="#" name="contact-form" autocomplete="off" novalidate>
+                <label for="user-name"> Ім'я</label>
+                <input type="text" id="user-name" name="user-name" />
 
+                <label for="user-tel"> Телефон </label>
+                <input type="tel" id="user-tel" name="user-tel" />
+
+                <label for="user-email"> Електронна пошта</label>
+                <input type="email" id="user-email" name="user-email" />
+            </form>
+        </div>
+    </div>
+
+<script src="modal.js"></script>
 </body>
 </html>
