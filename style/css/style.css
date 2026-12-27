@@ -535,4 +535,10 @@ address {
   text-underline-offset: 2px;
 }
 
+.circle {
+  width: 100px;
+  height: 100px;
+  color: var(--color-brand-light);
+}
+
 /*# sourceMappingURL=style.css.map */

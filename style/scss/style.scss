@@ -18,3 +18,8 @@
 @import "components/address";
 @import "components/modal";
 @import "components/form";
+@import "utils/mixin";
+
+.circle{
+  @include circle(100px, 100px, var(--color-brand-light));
+}
