@@ -1,6 +1,7 @@
 @import "utils/variable";
 @import "base";
 @import "utils/utils";
+@import "utils/layout";
 
 @import "components/buttons";
 @import "components/links";
@@ -17,13 +18,3 @@
 @import "components/address";
 @import "components/modal";
 @import "components/form";
-
-.section{
-  padding: 48px 0;
-}
-.container{
-  width: 100%;
-  max-width: 1288px;
-  margin: 0 auto;
-  padding: 0 24px;
-}

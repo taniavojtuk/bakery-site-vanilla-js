@@ -23,7 +23,7 @@
   position: relative;
   padding: 32px;
   background-color: var(--color-primary-dark);
-  background-image: url('../../../img/footer.png');
+  background-image: url('../../img/footer.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -40,7 +40,7 @@
 }
 .footer::before{
 
-  background-image: url('../../../img/bread-decor-small.png');
+  background-image: url('../../img/bread-decor-small.png');
   width: 180px;
   height: 120px;
   left: 0;
@@ -50,5 +50,5 @@
   width: 380px;
   height: 190px;
   right: 0;
-  background-image: url('../../../img/bread-decor-large.png');
+  background-image: url('../../img/bread-decor-large.png');
 }
