@@ -423,6 +423,7 @@ header {
 }
 
 .chefs-card {
+  align-items: flex-start;
   display: flex;
   gap: 30px;
 }
@@ -439,6 +440,7 @@ header {
 }
 
 .chef-photo {
+  flex-shrink: 0;
   border-radius: 4px 4px 4px 200px;
   box-shadow: -16px 16px 0 0 var(--color-primary-light), -16px 16px 0 2px var(--color-secondary-dark);
 }
@@ -457,14 +459,37 @@ header {
 }
 
 .formats-list {
-  flex-wrap: wrap;
-  padding: 0 24px;
   display: flex;
+  flex-wrap: wrap;
+  flex-grow: 1;
+  justify-content: center;
   gap: 20px;
+  padding: 0 24px;
+}
+@media (max-width: 1279px) {
+  .formats-list {
+    padding: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
 }
 
 .formats-item {
-  flex-basis: calc((100% - 40px) / 3);
+  flex: 0 0 327px;
+  max-width: 100%;
+  scroll-snap-align: start;
+}
+@media (max-width: 1279px) {
+  .formats-item {
+    flex: 0 0 327px;
+    scroll-snap-align: start;
+  }
+}
+@media (max-width: 767px) {
+  .formats-item {
+    flex: 0 0 327px;
+  }
 }
 
 .format-card {
@@ -482,6 +507,11 @@ header {
 
 .format-card:hover {
   transform: scale(1.05);
+}
+@media (max-width: 1279px) {
+  .format-card:hover {
+    transform: none;
+  }
 }
 
 .format-image {
@@ -503,6 +533,16 @@ header {
 .formats-title {
   margin-bottom: 80px;
 }
+@media (max-width: 1279px) {
+  .formats-title {
+    margin-bottom: 48px;
+  }
+}
+@media (max-width: 767px) {
+  .formats-title {
+    margin-bottom: 26px;
+  }
+}
 
 .format-text {
   font-size: 14px;
@@ -523,6 +563,11 @@ header {
   border-radius: 50%;
   border: 1px solid var(--color-primary-dark);
   cursor: pointer;
+}
+@media (max-width: 1279px) {
+  .carousel-button {
+    display: none;
+  }
 }
 
 .carousel-button:hover {

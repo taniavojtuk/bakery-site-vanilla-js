@@ -4,14 +4,34 @@
   gap: 32px;
 }
 .formats-list{
-  flex-wrap: wrap;
-  padding: 0 24px;
   display: flex;
+  flex-wrap: wrap;
+  flex-grow: 1;
+  justify-content: center;
   gap: 20px;
+  padding: 0 24px;
 
+  @include tablet{
+    padding: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
 }
+
 .formats-item{
-  flex-basis: calc((100% - 40px) / 3);
+  flex: 0 0 327px;
+  max-width: 100%;
+  scroll-snap-align: start;
+
+  @include tablet{
+    flex: 0 0 327px;
+    scroll-snap-align: start;
+  }
+
+  @include mobile{
+    flex: 0 0 327px;
+  }
 }
 
 .format-card{
@@ -34,6 +54,10 @@
 
 .format-card:hover{
   transform: scale(1.05);
+
+  @include tablet{
+    transform: none;
+  }
 }
 
 .format-image{
@@ -50,10 +74,18 @@
   font-size: 24px;
   font-weight: 600;
   color: var(--color-primary-light);
-
 }
+
 .formats-title{
   margin-bottom: 80px;
+
+  @include tablet{
+    margin-bottom: 48px;
+  }
+
+  @include mobile{
+    margin-bottom: 26px;
+  }
 }
 
 .format-text{
