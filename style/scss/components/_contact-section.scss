@@ -4,6 +4,10 @@
 .contact-container{
   display: flex;
   gap: 32px;
+
+  @include tablet{
+    flex-direction: column;
+  }
 }
 
 .contact-title{
@@ -14,6 +18,10 @@
   flex-shrink: 0;
   border: none;
   border-radius: 16px;
+
+  @include tablet{
+    width: 100%;
+  }
 }
 .contact-text{
   margin-bottom: 16px;

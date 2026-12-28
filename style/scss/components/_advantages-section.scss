@@ -1,6 +1,11 @@
 .advantages-section{
   background-color: var(--color-brand-normal);
   padding: 16px 0;
+
+  @include tablet{
+    background-color: transparent;
+    padding: 40px 0 20px;
+  }
 }
 
 .advantages-list{
@@ -8,10 +13,30 @@
   justify-content: space-between;
   gap: 40px;
 
+  @include tablet{
+    gap: 30px;
+    padding: 30px 40px;
+    background-color: var(--color-brand-light);
+    border-radius: 32px;
+  }
+
+  @include mobile{
+    flex-direction: column;
+    gap: 16px;
+  }
 }
 
 .advantages-item{
   color: var(--color-primary-light);
   font-size: 20px;
   font-weight: 300;
+
+  @include tablet{
+    color: var(--color-primary-dark);
+    font-size: 18px;
+  }
+
+  @include mobile{
+    font-size: 16px;
+  }
 }

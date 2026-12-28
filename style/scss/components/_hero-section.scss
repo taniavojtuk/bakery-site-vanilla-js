@@ -11,16 +11,37 @@
   background-position: center top;
   background-size: cover;
 
+  @include tablet {
+    background-position: 70% top;
+  }
+
+  @include mobile {
+    padding: 124px 0;
+  }
 }
 
 .hero-title {
   margin-bottom: 0;
   color: var(--color-primary-light);
   text-align: center;
-  font-size: 128px;
+  font-size: clamp(40px, 8.9vw, 128px);
   font-weight: 900;
+
+  @include mobile {
+    margin-bottom: 48px;
+    line-height: 1;
+  }
 }
 
 .hero-title .accent {
   color: var(--color-brand-normal);
+}
+
+.hero-button {
+  display: none;
+
+  @include tablet {
+    display: block;
+    margin: 0 auto;
+  }
 }
