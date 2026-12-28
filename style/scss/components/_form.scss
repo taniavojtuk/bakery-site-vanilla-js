@@ -1,6 +1,10 @@
 .form-field{
   position: relative;
   margin-bottom: 32px;
+
+  @include mobile{
+    margin-bottom: 24px;
+  }
 }
 .form-label{
   position: absolute;
@@ -20,6 +24,10 @@
   border: 1px solid var(--color-secondary-dark);
   border-radius: 8px;
   background-color: transparent;
+
+  @include mobile{
+    padding: 8px 24px;
+  }
 }
 
 .form-input:focus{
@@ -49,6 +57,10 @@
   font-size: 12px;
   line-height: 1.5;
   text-align: center;
+
+  @include mobile{
+    margin-bottom: 0;
+  }
 }
 
 .form-terms-link{

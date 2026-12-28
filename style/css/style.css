@@ -75,6 +75,11 @@ img {
   border-radius: 8px;
   cursor: pointer;
 }
+@media (max-width: 767px) {
+  .button {
+    padding: 10px 24px;
+  }
+}
 
 .button:hover {
   background-color: transparent;
@@ -582,6 +587,16 @@ header {
 .contact-section {
   padding-bottom: 96px;
 }
+@media (max-width: 1279px) {
+  .contact-section {
+    padding-bottom: 48px;
+  }
+}
+@media (max-width: 767px) {
+  .contact-section {
+    padding-bottom: 0px;
+  }
+}
 
 .contact-container {
   display: flex;
@@ -590,6 +605,11 @@ header {
 @media (max-width: 1279px) {
   .contact-container {
     flex-direction: column;
+  }
+}
+@media (max-width: 767px) {
+  .contact-container {
+    gap: 24px;
   }
 }
 
@@ -605,15 +625,27 @@ header {
 @media (max-width: 1279px) {
   .contact-map {
     width: 100%;
+    max-width: 603px;
+    height: 400px;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 767px) {
+  .contact-map {
+    width: calc(100% + 48px);
+    height: 176px;
+    margin: 0 auto;
   }
 }
 
 .contact-text {
   margin-bottom: 16px;
-}
-
-.contact-text {
   color: var(--color-brand-dark);
+}
+@media (max-width: 767px) {
+  .contact-text {
+    font-size: 16px;
+  }
 }
 
 .footer-container {
@@ -743,6 +775,11 @@ address {
   position: relative;
   margin-bottom: 32px;
 }
+@media (max-width: 767px) {
+  .form-field {
+    margin-bottom: 24px;
+  }
+}
 
 .form-label {
   position: absolute;
@@ -762,6 +799,11 @@ address {
   border: 1px solid var(--color-secondary-dark);
   border-radius: 8px;
   background-color: transparent;
+}
+@media (max-width: 767px) {
+  .form-input {
+    padding: 8px 24px;
+  }
 }
 
 .form-input:focus {
@@ -791,6 +833,11 @@ address {
   font-size: 12px;
   line-height: 1.5;
   text-align: center;
+}
+@media (max-width: 767px) {
+  .form-terms {
+    margin-bottom: 0;
+  }
 }
 
 .form-terms-link {

@@ -1,5 +1,13 @@
 .contact-section{
   padding-bottom: 96px;
+
+  @include tablet{
+    padding-bottom: 48px;
+  }
+
+  @include mobile{
+    padding-bottom: 0px;
+  }
 }
 .contact-container{
   display: flex;
@@ -7,6 +15,10 @@
 
   @include tablet{
     flex-direction: column;
+  }
+
+  @include mobile{
+    gap: 24px;
   }
 }
 
@@ -21,12 +33,23 @@
 
   @include tablet{
     width: 100%;
+    max-width: 603px;
+    height: 400px;
+    margin: 0 auto;
+  }
+
+  @include mobile{
+    width: calc(100% + 48px);
+    height: 176px;
+    margin: 0 auto;
   }
 }
 .contact-text{
   margin-bottom: 16px;
-}
-
-.contact-text{
   color: var(--color-brand-dark);
+
+  @include mobile{
+    font-size: 16px;
+  }
+
 }
