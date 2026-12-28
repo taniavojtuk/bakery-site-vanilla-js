@@ -2,11 +2,23 @@
   margin-bottom: 16px;
   font-size: 40px;
   font-weight: 600;
+
+  @include mobile {
+    font-size: 24px;
+  }
 }
 
 .chefs-title{
   position: relative;
   margin: 0 auto 80px;
+
+  @include tablet{
+    margin-bottom: 48px;
+  }
+
+  @include mobile{
+    margin-bottom: 24px;
+  }
 }
 
 .chefs-title::before, .chefs-title::after{
@@ -16,6 +28,14 @@
   width: 352px;
   border: 2px solid var(--color-brand-light);
   content: '';
+
+  @include tablet {
+    width: 20%;
+  }
+
+  @include mobile {
+    display: none;
+  }
 }
 
 .chefs-title::before{
@@ -33,10 +53,18 @@
 }
 .chefs-item{
   flex-basis: calc((100% - 30px) / 2);
+
+  @include tablet{
+    flex-basis: 100%;
+  }
 }
 
 .chef-text p{
   margin-bottom: 24px;
+
+  @include mobile{
+    font-size: 14px;
+  }
 }
 .chef-text p:last-child{
   margin-bottom: 0;
@@ -44,10 +72,26 @@
 
 .chefs-card{
   display: flex;
-  gap: 30px
+  gap: 30px;
+
+  @include tablet{
+    max-width: 605px;
+    margin: 0 auto;
+  }
+
+  @include mobile{
+    gap: 16px;
+  }
 }
 .chef-photo{
   border-radius: 4px 4px 4px 200px;
   box-shadow: -16px 16px 0 0 var(--color-primary-light),
   -16px 16px 0 2px var(--color-secondary-dark);
+
+  @include mobile{
+    width: 140px;
+    border-radius: 4px 4px 4px 116px;
+    box-shadow: -8px 8px 0 0 var(--color-primary-light),
+    -8px 8px 0 2px var(--color-secondary-dark);
+  }
 }

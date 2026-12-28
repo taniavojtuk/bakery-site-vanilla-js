@@ -1,10 +1,21 @@
 .traditions-section{
   padding-top: 96px;
+
+  @include tablet{
+    padding-top: 40px;
+  }
+  @include mobile {
+    padding-bottom: 36px;
+  }
 }
 .traditions-container{
   display: flex;
   justify-content: space-between;
   gap: 40px;
+
+  @include tablet{
+    align-items: center;
+  }
 }
 
 .traditions-content{
@@ -17,6 +28,12 @@
 
 .traditions-text.limited{
   max-width: 340px;
+
+  @include mobile{
+    max-width: none;
+    margin-bottom: 0;
+  }
+
 }
 
 .traditions-text .accent{
@@ -26,4 +43,23 @@
 
 .traditions-text .uppercase{
   text-transform: uppercase;
+}
+
+.traditions-image{
+
+  @include tablet{
+    width: 350px;
+    height: 500px;
+    object-fit: cover;
+  }
+
+  @include mobile{
+    display: none;
+  }
+}
+
+.traditions-text {
+  @include tablet {
+    font-size: 16px;
+  }
 }
