@@ -161,10 +161,15 @@ header {
   font-size: clamp(40px, 8.9vw, 128px);
   font-weight: 900;
 }
-@media (max-width: 767px) {
+@media (max-width: 1279px) {
   .hero-title {
     margin-bottom: 48px;
     line-height: 1;
+  }
+}
+@media (max-width: 767px) {
+  .hero-title {
+    font-size: min(67px, 17.8vw);
   }
 }
 
@@ -179,6 +184,11 @@ header {
   .hero-button {
     display: block;
     margin: 0 auto;
+  }
+}
+@media (max-width: 767px) {
+  .hero-button {
+    padding: 10px 24px;
   }
 }
 

@@ -27,9 +27,13 @@
   font-size: clamp(40px, 8.9vw, 128px);
   font-weight: 900;
 
-  @include mobile {
+  @include tablet {
     margin-bottom: 48px;
     line-height: 1;
+  }
+
+  @include mobile {
+    font-size: min(67px, 17.8vw);
   }
 }
 
@@ -43,5 +47,8 @@
   @include tablet {
     display: block;
     margin: 0 auto;
+  }
+  @include mobile {
+    padding: 10px 24px;
   }
 }
