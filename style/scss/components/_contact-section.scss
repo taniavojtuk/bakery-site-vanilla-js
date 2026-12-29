@@ -39,9 +39,7 @@
   }
 
   @include mobile{
-    width: calc(100% + 500px);
-    height: 176px;
-    margin: 0 auto;
+    height: 250px;
   }
 }
 .contact-text{

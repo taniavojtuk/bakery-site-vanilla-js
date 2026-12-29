@@ -81,7 +81,7 @@
   }
 }
 
-.footer-menu .address-list{
+.footer-menu, .address-list{
   display: flex;
   flex-direction: column;
   gap: 16px;

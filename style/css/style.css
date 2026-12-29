@@ -632,9 +632,7 @@ header {
 }
 @media (max-width: 767px) {
   .contact-map {
-    width: calc(100% + 500px);
-    height: 176px;
-    margin: 0 auto;
+    height: 250px;
   }
 }
 
@@ -736,13 +734,13 @@ header {
   }
 }
 
-.footer-menu .address-list {
+.footer-menu, .address-list {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 @media (max-width: 767px) {
-  .footer-menu .address-list {
+  .footer-menu, .address-list {
     align-items: center;
   }
 }
@@ -787,6 +785,8 @@ address {
 }
 
 .address-copyright {
+  margin: 16px 0 0;
+  color: var(--color-secondary-dark);
   font-size: 14px;
 }
 
