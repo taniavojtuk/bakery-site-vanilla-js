@@ -594,7 +594,7 @@ header {
 }
 @media (max-width: 767px) {
   .contact-section {
-    padding-bottom: 0px;
+    padding-bottom: 24px;
   }
 }
 
@@ -632,7 +632,7 @@ header {
 }
 @media (max-width: 767px) {
   .contact-map {
-    width: calc(100% + 48px);
+    width: calc(100% + 500px);
     height: 176px;
     margin: 0 auto;
   }
@@ -678,6 +678,18 @@ header {
   background-size: cover;
   background-position: center;
 }
+@media (max-width: 1279px) {
+  .footer {
+    padding: 32px 0 100px;
+  }
+}
+@media (max-width: 767px) {
+  .footer {
+    padding: 32px 0 46px;
+    font-size: 16px;
+    text-align: center;
+  }
+}
 
 .footer::before, .footer::after {
   position: absolute;
@@ -693,12 +705,58 @@ header {
   height: 120px;
   left: 0;
 }
+@media (max-width: 1279px) {
+  .footer::before {
+    width: 120px;
+    height: 80px;
+  }
+}
+@media (max-width: 767px) {
+  .footer::before {
+    display: none;
+  }
+}
 
 .footer::after {
   width: 380px;
   height: 190px;
   right: 0;
   background-image: url("../../img/bread-decor-large.png");
+}
+@media (max-width: 1279px) {
+  .footer::after {
+    width: 220px;
+    height: 120px;
+  }
+}
+@media (max-width: 767px) {
+  .footer::after {
+    width: 140px;
+    height: 70px;
+  }
+}
+
+.footer-menu .address-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+@media (max-width: 767px) {
+  .footer-menu .address-list {
+    align-items: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer-container, .footer-nav, .footer-address {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.social-list {
+  display: flex;
+  gap: 24px;
 }
 
 address {

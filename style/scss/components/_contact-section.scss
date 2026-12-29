@@ -6,7 +6,7 @@
   }
 
   @include mobile{
-    padding-bottom: 0px;
+    padding-bottom: 24px;
   }
 }
 .contact-container{
@@ -39,7 +39,7 @@
   }
 
   @include mobile{
-    width: calc(100% + 48px);
+    width: calc(100% + 500px);
     height: 176px;
     margin: 0 auto;
   }
